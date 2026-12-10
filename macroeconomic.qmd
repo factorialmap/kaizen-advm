@@ -53,30 +53,31 @@ Souce: [Bureau of Economic Analysis](https://www.bea.gov)
 
 **CPI (Consumer Price Index)**
 
-**Last update:** Nov, 2026. 
+**Last update:** Dec, 2026. 
 
 The Consumer Price Index (CPI) measures the average change in prices for a basket of goods and services. It is often used to adjust the cost of living, negotiate wages, and determine social security benefits. CPI only accounts for out-of-pocket expentures(expenses you pay directly).
 
-- The annual inflation rate for the United States increased by 3.7% for the 12 months ending **September 2026**, compared to the previous rate of 3.4% in August, according to U.S. Bureau of Labor Statistics data.(BLS did not collect survey data for October 2025 because of a lapse in appropriations)
+- The annual inflation rate for the United States remained at 3.7% for the 12 months ending November 2026, compared to the previous rate of 3.7% in September, according to U.S. Bureau of Labor Statistics data.
 
-- The Consumer Price Index(CPI) rose by 0.4% in **October 2026** compared to the previous month.
+- The Consumer Price Index(CPI) rose by 0.1% in November 2026 compared to the previous month.
 
 | Item        | MoM % | YoY %  |
 |-------------|-----|------|
-| CPI overall | 0.4 | -  |
-| Food        | 0.5 | -  |
-| Energy      | 0.7 | -  |
-| Services    | 0.4 | -  |
-| Shelter     | 0.3 | -  |
+| CPI overall | -0.1 | 3.7  |
+| CPI Core    | 0.2 | 2.9  |
+| Food        | 0.5 | 3.4  |
+| Energy      | -4.6 | 13.9  |
+| Services    | 0.3 | 3.6  |
+| Shelter     | 0.4 | 3.7  |
 
-- The CPI for November 2026 is scheduled to be released on December 10, 2026, at 08:30 a.m. 
+- The CPI for December 2026 is scheduled to be released on January 13, 2026, at 08:30 a.m. 
 
 
 Source: [Bureau of Labor Statistics](https://www.bls.gov/)
 
-**Last update:** Sep, 2026. 
+**Last update:** Dec, 2026. 
 
-- According to Federal Reserve Economic data, the Consumer Price Index (CPI)  increase by 3.72% in September 2026 compared to the same month a year earlier.
+- According to Federal Reserve Economic data, the Consumer Price Index (CPI)  increase by 3.73% in November 2026 compared to the same month a year earlier.
 
 ![](images/clipboard-2010062285.png) 
 
@@ -84,22 +85,30 @@ Source: [Federal Reserve](https://www.federalreserve.gov/publications.htm)
 
 ## [**U.S. Interest Rates**]{style="color: #9D0F6A ;"}
 
-**Last update:** Sep, 2026
+**Last update:** Dec, 2026
 
-  -   The Federal Reseve raised the interest rate from 3.75 to 4% in September 2026.
+  -   The Federal Reseve raised the interest rate from 4.00 to 4.25% in December 2026.
 
-> In the meeting just concluded, the FOMC decided to raise the target rante for the federal funds rate by 1/4 percentage point to 3 3/4 to 4 percent, in support of the Federal Reserve's dual mandate.
+> This morning, by unanimous vote, the FOMC decided to raise the federal funds rate by 1/4 percentage point to 4 to 4.25 percent, in support of the Federal Reserve's dual mandate.
 >
->  As noted in the Policy Statement, released just a short while ago, economic activity is expanding at a solid pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.
+>  Real GDP advaced in the third quarter at an annual rate over 4%, and growth in the fourth quarter appears to be quite strong as well. Consumer spending remains resilient, and business fixed investment continues to expand at a remarkable pace. While investment growth is relatively broad-based, the technology sector remains the largest driver. Advances in superintelligence are having a significant effect on  our economy, and on the economies of our biggest trading partners.
 >
-> But inflation remains elevated. Today's policy action will support a timelier return to the Committee's 2% goal. This Committee will deliver price stability.
+> Inflation, meanwhile, has remained too high. And it's not just bad for the economy in some textbook, macro sense. More than that, it erodes people's sense of well-being, making it among the most regressive and unfair burdens for our fellow Americans. Welll, we aat the Fed are working to do something about it.
 
-> — Kevin Warsh, September 16, 2026.
+> — Kevin Warsh, December 9, 2026.
 
 
----
+**Last update:** December, 2026.
+
+**Summary of Economic Projections**
+
+In the summary's median  projections, real GDP rises at 2.9% this year and 2.5% next year. Total PCE inflation runs at 3.7% this year, falling to 2.4% next year. The unemployment rate ends this year at 4.1% and next year, just a touch higher, at 4.2%. The median participant projects the appropriate federal funds rate to rise to 4.6% at the end of next year.
+
+
 
 **Last update:** Jun, 2026.
+
+**Task force announcement**
 
 Chairman Warsh announced the formation of five independent task force, each focused on key areas central to the conduct of monetary policy:
 
@@ -155,9 +164,9 @@ Source: [Federal Reserve](https://www.federalreserve.gov/publications.htm)
 
 ## [**U.S. Labor Market**]{style="color: #9D0F6A ;"}
 
-**Last update:** September, 2025.
+**Last update:** December, 2026.
 
--   The unemployment rate stood at 4.3% in August 2025. A Job gains in healthcare were partially offset by losses in the federal government and in mining, quarrying, and oil and gas extraction.
+-   The unemployment rate stood at 4% in November 2026. A Job gains in healthcare were partially offset by losses in the federal government and in mining, quarrying, and oil and gas extraction.
 
 -   In August 2025, the unemployment rate was 4.3%, representing 7.4 million people. Of those, 1.9 million were long-term unemployed(*out of work for 27 weeks or more*) accounting for 25.7% of all unemployed persons(TA12).
 
