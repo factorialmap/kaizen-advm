@@ -96,3 +96,48 @@ execute:
 **6.4. Set goals for year two: 3–5 U.S. clients and a growing team**
 
 :::
+
+
+::: panel-tabset
+## Strategic Evolution (2026-2027)
+
+During the initial planning phase, Massachusetts was selected because of proximity to MIT and its innovation ecosystem. As additional market research was conducted, particularly regardin U.S. demographic growth, manufacturing expansion, workforce demand, housing economics, and business development opportunities, it became evident that rapidly growing North Texas communities offered a stronger combination of population growth, manufacturing expansion, entrepreneurial opportunities, lower operational costs and long-term business scalability.
+
+
+
+![Business Plan](img/calendar_stgevol.png)
+
+## Activity details
+
+**1.1. Immigration process I-140 aproved**
+
+**1.2. Business planning**
+
+**1.3. MIT pathway evaluation**
+
+**1.4. Market Study**
+
+**2.1. MIT education intergration**
+
+**2.2. Boston ecosystem analysis**
+
+**2.3. Business model validation**
+
+**3.1. Focus on high-growth communities**
+
+**3.2. Learn manufacturing consulting**
+
+**3.3. Manufacturing ecosystem engagement**
+
+**3.4. Continued MIT online education (Micromaster)**
+
+**4.1. Regional client acquisition**
+
+**4.2. Team growth**
+
+**4.3. Advanced analytics services**
+
+**4.4. Manufacturing transformation programs**
+
+:::
+
