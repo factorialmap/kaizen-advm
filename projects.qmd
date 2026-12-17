@@ -3,7 +3,7 @@ title: "Projects"
 subtitle: "What have I built or contributed that demonstrates my expertise?"
 ---
 
-## Bertin S/A (1999-2009)
+## 1999-2009 Bertin S/A
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
@@ -48,7 +48,7 @@ Bertin S/A was a beef protein producer later integrated into JBS Global through 
 ![Phases of the manufacturing process where I contributed to implementing process improvements](img/kaizen_jbs_bertin.png)
 :::
 
-## GovBR (2011-2012)
+## 2011-2012 Governança Brasil
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
@@ -81,7 +81,7 @@ I supported the company's valuation during the M&A process by building complianc
 ![An example of multidimensional modeling - business intelligence in 2012](img/govbr_2.png)
 :::
 
-## Portobello Shop (2014-2016)
+## 2014-2016 Portobello Shop
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
@@ -115,7 +115,7 @@ My role supported three strategic priorities: store expansion, same-store revenu
 ![Improvement projects underway in 2016 - Public Report](img/portobello_3.png)
 :::
 
-## Delta Brindes (2019-2024)
+## 2019-2024 Delta Brindes
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
@@ -152,7 +152,7 @@ Later supported executive decision-making with data, with expanded responsabilit
 
 ![Business Intelligence Project at Delta Brindes Corporativos](img/delta_brindes_action.png)
 
-## Delta Brindes(2024-2025)
+## 2024-2025 Delta Brindes
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
@@ -186,7 +186,7 @@ Delta manufactures and distributes corporate gifts nationwide in Brazil, serving
 
 ![Systems integration process and challenges](img/delta_brindes_2025.png)
 
-## FIPE (2025-2026)
+## 2025-2026 FIPE
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
@@ -261,7 +261,7 @@ SARESP is São Paulo's statewide assessment system, analogous in some respects t
 ![Reading results - Source SARESP 2025;Dados abertos da educação](img/education_grade_score_evolution_reading.png)
 :::
 
-## FIPE (2027-2028)
+## 2026-2028 FIPE
 
 ### [**Business**]{style="color: #9D0F6A ;"}
 
