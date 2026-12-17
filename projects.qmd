@@ -233,7 +233,6 @@ São Paulo Institute of Economic Research is a Brazilian research institute focu
 
 ### [**Accomplishments**]{style="color: #9D0F6A ;"}
 
-
 - **2026 MEC(Ministry of Education) Gold Seal** under the National Commitment to Literacy Program(Compromisso Nacional Criança Alfabetizada) in February. This recognition is awarded to states that meet literacy targets and demostrate strong implementation of teacher training, instructional materials, and learning monitoring policies.
 
 - **2025 SARESP(annual external assessment to measures student learning levels and school performance across the state)**: São Paulo improved across all grades, particularly in early literacy and mathematics.
@@ -242,20 +241,16 @@ São Paulo Institute of Economic Research is a Brazilian research institute focu
 
 - **2025 IDEB**: São Paulo achieved its highest numerical scores in history acrosss all educational stages
 
-
 ::: panel-tabset
 ## SARESP GENERAL RESULTS
 
-![Using NAEP visual chart - Source SARESP 2025;Dados abertos da educação](img/saresp_2025.png)
-**SARESP Results**
+![Using NAEP visual chart - Source SARESP 2025;Dados abertos da educação](img/saresp_2025.png) **SARESP Results**
 
 São Paulo is moving from recovery to improvement. Between 2023 and 2025, proficiency and achievement increased across all grades, led by strong gains in early literacy and mathematics. While middle-school performance remains a challenge, the system's trajectory is positive.
 
 **What is SARESP?**
 
 SARESP is São Paulo's statewide assessment system, analogous in some respects to state accountability tests in the United States(e.g., frequent monitoring of student achievement, greater use of assessment data to guide instruction, stronger focus on literacy and numeracy recovery after the pandemic, alignment between assessment results and targeted interventions)
-
-
 
 ## SARESP MATH
 
@@ -265,3 +260,27 @@ SARESP is São Paulo's statewide assessment system, analogous in some respects t
 
 ![Reading results - Source SARESP 2025;Dados abertos da educação](img/education_grade_score_evolution_reading.png)
 :::
+
+## FIPE (2027-2028)
+
+### [**Business**]{style="color: #9D0F6A ;"}
+
+The São Paulo Institute of Economic Research is a Brazilian research institute focused on economic studies, and market analysis.
+
+### [**Goals**]{style="color: #9D0F6A ;"}
+
+- Technical Lead for Data Science, responsible for the design, delivery, and continuous evolution of analytics and solutions supporting the Education Department's Intelligene Center.
+- Provide technical leadership for data science and analytics initiatives that support the Education Department's Intelligence Center, driving strategy, innovation, governance, and the implementation of data-driven solutions.
+- By 2027, lead São Paulo Brazil's top performer on ENEM and SAEB and set a new SARESP record.
+
+> **ENEM**: Brazil's national high school exam, widely used for college admissions \| **SAEB**: Brazil's national assessment of K-12 educational quality \| **SARESP**: São Paulo's statewide student assessment achievement
+
+### [**Activities**]{style="color: #9D0F6A ;"}
+
+- Translate high-level business problems into actionable data science roadmaps, scoping projects and ensuring timely delivery.
+
+- Act as primary technical point of contact for product managers, softare engineers, and executive stakeholders.
+
+- Define the end-to-end architecture for data pipelns, machine learning models, and production infrastructure.
+
+- Review models and code, enforce engineering best practices, and guide junior or mid-level data scientists.
