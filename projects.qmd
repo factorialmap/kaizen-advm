@@ -279,8 +279,8 @@ The São Paulo Institute of Economic Research is a Brazilian research institute 
 
 - Translate high-level business problems into actionable data science roadmaps, scoping projects and ensuring timely delivery.
 
-- Act as primary technical point of contact for product managers, softare engineers, and executive stakeholders.
+- Act as primary technical point of contact for product managers, software engineers, and executive stakeholders.
 
-- Define the end-to-end architecture for data pipelns, machine learning models, and production infrastructure.
+- Define the end-to-end architecture for data pipelines, machine learning models and, production infrastructure.
 
 - Review models and code, enforce engineering best practices, and guide junior or mid-level data scientists.
